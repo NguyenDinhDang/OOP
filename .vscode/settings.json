@@ -1,15 +1,13 @@
 {
     "java.project.sourcePaths": [
-        "src/main/java",
-        "exercises",
-        "src/THProduct"
+        "src/main/java"
     ],
     "java.project.outputPath": "bin",
-    "java.jdt.ls.java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.10002-hotspot",
+    "java.jdt.ls.java.home": "/usr/lib/jvm/java-25-openjdk-amd64",
     "java.configuration.runtimes": [
         {
-            "name": "JavaSE-21",
-            "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.10002-hotspot",
+            "name": "JavaSE-25",
+            "path": "/usr/lib/jvm/java-25-openjdk-amd64",
             "default": true
         }
     ],
