@@ -26,9 +26,19 @@ public class Main {
         return result;
     }
 
+    public static void printPrime(int n, int m) {
+        for (int i =n; i<=m; i++) {
+            if(isPrime(i)) {
+                System.out.println("So " + i + " la so nguyen to");
+            } 
+        }
+            
+        
+    }
+
 
     public static void main (String arg[]) {
-        System.out.println("Hello World");
+        System.out.println("Xin chào lão bản");
         Scanner scanner = new Scanner(System.in);
         
         int n = scanner.nextInt();
@@ -43,7 +53,9 @@ public class Main {
 
         int giaithua = calculateFactorial(n);
         System.out.println("Giai thua cua " + n + " la: " + giaithua);
-        scanner.close();
+        int m = scanner.nextInt();
+        printPrime(n, m);
+        scanner.close();    
     }
     
 
