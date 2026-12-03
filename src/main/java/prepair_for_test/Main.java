@@ -14,6 +14,18 @@ public class Main {
         return true;
     }
 
+    
+    public static int calculateFactorial(int n) {
+        int result = 1;
+        if (n < 0) {
+            return -1; 
+        }
+        for (int i = 1; i <= n; i++) {
+            result *= i;
+        }
+        return result;
+    }
+
 
     public static void main (String arg[]) {
         System.out.println("Hello World");
@@ -28,6 +40,9 @@ public class Main {
         } else {
             System.out.println("Khong la so nguyen to");
         }
+
+        int giaithua = calculateFactorial(n);
+        System.out.println("Giai thua cua " + n + " la: " + giaithua);
         scanner.close();
     }
     
