@@ -29,13 +29,26 @@ public class Main {
     public static void printPrime(int n, int m) {
         for (int i =n; i<=m; i++) {
             if(isPrime(i)) {
-                System.out.println("So " + i + " la so nguyen to");
+                System.out.println(i);
             } 
         }
-            
-        
     }
 
+    public static void hat (int n, int m) {
+        int result = 1;
+        for (int i = 0; i< m ; i++) {
+            result *=n  ;
+        }
+        System.out.println("Ket qua cua " + n + " mu " + m + " la: " + result);
+    }
+
+    public static void caculateSumFactorial(int n) {
+        int sum = 0;
+        for (int i =0; i<n; i++) {
+            sum += calculateFactorial(i);
+        }
+        System.out.println("Tong giai thua cua cac so tu 0 den " + (n - 1) + " la: " + sum);
+    }
 
     public static void main (String arg[]) {
         System.out.println("Xin chào lão bản");
@@ -55,6 +68,8 @@ public class Main {
         System.out.println("Giai thua cua " + n + " la: " + giaithua);
         int m = scanner.nextInt();
         printPrime(n, m);
+        hat(n, m);
+        caculateSumFactorial(n);
         scanner.close();    
     }
     
