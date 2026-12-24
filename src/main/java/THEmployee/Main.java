@@ -1,5 +1,4 @@
 package THEmployee;
-import java.util.*;
 
 public class Main {
 
@@ -13,8 +12,9 @@ public class Main {
      
 
       for (Employee employee : employees ) {
-        employee.work;
+        employee.work();
       }
+
 
     }
 
