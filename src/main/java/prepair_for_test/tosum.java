@@ -1,6 +1,6 @@
-import java.util.*;
+package prepair_for_test;
 
-public class toSum {
+public class tosum {
     public void swap (int arr[], int a, int b) {
         int temp = arr[a];
         arr[a] = arr[b];
