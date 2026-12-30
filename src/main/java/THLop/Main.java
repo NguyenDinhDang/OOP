@@ -7,8 +7,8 @@ public class Main {
         System.out.println("Starting...");
 
         int id = scanner.nextInt();
-        String name = scanner.nextLine();
         scanner.nextLine();
+        String name = scanner.nextLine();
         int age = scanner.nextInt();
 
         Student st1 = new Student();
@@ -16,7 +16,11 @@ public class Main {
         st1.setID(id);
         st1.setAge(age);
 
-        
+        displayInfoStudent display = new displayInfoStudent();
+
+        display.displayInfoStd(st1);
+
+        scanner.close();
        
     }
 }
