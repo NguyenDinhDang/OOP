@@ -1,39 +1,22 @@
 package THLop;
-import java.util.Scanner;
+import java.util.*;
 
 public class Main {
-    public static void main(String[] args) {
-        Student[] students = {
-            new Student(1, "Nguyen", 20),
-            new Student(2, "Khang Lốp LGBT", 22),
-            new Student(3, "Khang Tran", 19),
-            new Student(4, "Khang gg", 19),
-            new Student(12, "Tran", 19)
-        };
+    public static void main () {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Starting...");
 
-        // Scanner scanner = new Scanner(System.in);
-        // Student student = new Student();
-        // int id;
-        // String name;
-        // int age;
-        // System.out.print("Nhap ID: ");
-        // id = scanner.nextInt();
-        // scanner.nextLine(); 
-        // System.out.print("Nhap Ten: ");
-        // name = scanner.nextLine();
-        // System.out.print("Nhap Tuoi: ");
-        // age = scanner.nextInt();
-        // student.setId(id);
-        // student.setName(name);
-        // student.setAge(age);
-        // System.out.println("ID: " + student.getId());
-        // System.out.println("Name: " + student.getName());
-        // System.out.println("Age: " + student.getAge());
-        // scanner.close();
+        int id = scanner.nextInt();
+        String name = scanner.nextLine();
+        scanner.nextLine();
+        int age = scanner.nextInt();
 
-        StudentServices studentServices = new StudentServices();
-        studentServices.displayAllStudents(students);
-        studentServices.printStudentById(students, 8);
-        studentServices.printStudentWithIdGreaterThan(students, 1);
+        Student st1 = new Student();
+        st1.setName(name);
+        st1.setID(id);
+        st1.setAge(age);
+
+        
+       
     }
 }

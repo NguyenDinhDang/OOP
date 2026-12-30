@@ -6,46 +6,49 @@ public class Student {
     private int age;
 
     public Student (int id, String name, int age) {
-        setId(id);
+        setID(id);
         setName(name);
         setAge(age);
     }
 
-    public Student() {
-        
+    public Student () {
+
+    };
+
+    public int getID () {
+        return id;
     }
 
-    public void setId(int id) {
-        if (id <= 0) {
-            throw new IllegalArgumentException("ID phai lon hon 0");
+    public String getName () {
+        return name;
+    }
+
+    public int getAge () {
+        return age;
+    }
+
+    public void setID (int id) {
+        if (id <= 0 ) {
+            throw new IllegalArgumentException("Khong hop le");
         }
         this.id = id;
     }
 
-    public void setName(String name) {
-        if (name == null || name == "") {
-            throw new IllegalArgumentException("Ten khong duoc de trong");
+    public void setName (String name) {
+        if (name == " " || name.toLowerCase() == null) {
+            throw new IllegalArgumentException("Khong hop le");
         }
         this.name = name;
     }
 
-    public void setAge(int age) {
-        if (age <= 0) {
-            throw new IllegalArgumentException("tuoi phai lon hon 0");
+    public void setAge (int age) {
+        if (id <= 0 ) {
+            throw new IllegalArgumentException("Khong hop le");
         }
         this.age = age;
     }
 
-    public int getId() {
-        return id;
-    }
 
-    public String getName() {
-        return name;
-    }
 
-    public int getAge() {
-        return age;
-    }
 
 }
