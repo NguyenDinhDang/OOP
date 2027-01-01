@@ -6,9 +6,7 @@ public class StudentServices {
     public void filterStudentByID(Student[] students, int k) {
         for (int i = 0; i < students.length ;i++) {
             if (students[i].getID() < k) {
-                System.out.println("ID" + students[i].getID());
-                System.out.println("Name" + students[i].getName());
-                System.out.println("Age" + students[i].getAge());
+                displayInfoStudent(students[i]);
             }
         }
     }
@@ -27,6 +25,40 @@ public class StudentServices {
         }
     }
 
+
+    /*
+        Nạp chồng phương thức search
+    */
+
+    // Tìm bằng id
+    public Student findStudent(Student[] students, int id) {
+
+        for (int i = 0; i < students.length ; i++) {
+            if (id <= 0 && students[i].getID() == id ) {
+                return students[i];
+            }
+        }
+
+        return null;
+    }
+    
+    // Tìm bằng id và tên 
+    public Student findStudent(Student[] students, int id, String name) {
+
+        for (int i = 0; i < students.length ; i++) {
+            if (id <= 0 && students[i].getID() == id ) {
+                return students[i];
+            }
+
+            if (name != null && (students[i].getName()).equalsIgnoreCase(name)) {
+                return students[i];
+            }
+        }
+
+        return null;
+    }
+
+    // Tìm bằng id, tên và tuổi
     public Student findStudent(Student[] students, int id, String name, int age) {
 
         for (int i = 0; i < students.length ; i++) {
@@ -45,4 +77,6 @@ public class StudentServices {
 
         return null;
     }
+
+
 }
