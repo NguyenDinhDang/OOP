@@ -1,4 +1,5 @@
 package THLop;
+import java.util.Scanner;
 
 public class StudentServices {
 
@@ -15,16 +16,9 @@ public class StudentServices {
         System.out.println("ID: " + student.getID());
         System.out.println("Ten: " + student.getName());
         System.out.println("Tuoi: " + student.getAge());
-    }
 
-    public void displayInfoStudents(Student[] students) {
-        for (Student student : students) {
-            System.out.println("ID: " + student.getID());
-            System.out.println("Ten: " + student.getName());
-            System.out.println("Tuoi: " + student.getAge());
-        }
+        System.out.println("");
     }
-
 
     /*
         Nạp chồng phương thức search
@@ -78,5 +72,25 @@ public class StudentServices {
         return null;
     }
 
+    public Student[] inputStudent(int n) {
+        Scanner scanner = new Scanner(System.in);
+        Student[] students = new Student[n];
+        for ( int i = 0; i < n; i++) {
+            System.out.println("Nhap sinh vien thu " + (i + 1));
+            System.out.print("ID " + (i + 1) + ":");
+            int id = scanner.nextInt();
+            scanner.nextLine();
+            System.out.print("Name " + (i + 1) + ":");
+            String name = scanner.nextLine();
+            System.out.print("Age " + (i + 1) + ":");
+            int age = scanner.nextInt();
+
+            students[i] = new Student(id, name, age);
+        }
+
+        scanner.close();
+        System.out.println("Added sucess");
+        return students;
+    }
 
 }
